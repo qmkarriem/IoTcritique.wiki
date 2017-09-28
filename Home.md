@@ -18,8 +18,10 @@ iBaby Labs, Inc. develops cloud based baby monitors that enables parents to watc
 
 Uses AWS. HTTPS is enabled for the communication between Apps and Amazon Web Services. (The alert file paths are encrypted and random, hacker will not be able to just change a serial number to get others’ files. Also our monitors are hosted by Amazon Servers, therefore, the security is very high equivalent to military security.)”
 
-Prototype / Critique
-Potentially useless data flows and ability to affect a child's space from the cloud, poorly secured. Encouragement of absentee parenting. I have a parody idea for a large, restrictive worn prototype that sends text messages to parents (and any one subscribed) whenever a child falls down. The physical object/enclosure itself should be large enough that it makes falling more likely. The device might use tilt sensors or accelerometers to detect a fall.
+### Critique
+I was struck by the array of potentially useless data flows and ability to affect a child's space from the cloud, poorly secured and exposed to the cloud, along with the seeming tacit encouragement of absentee parenting that so much functionality espouses. I have a parody idea for a large, restrictive worn prototype that sends text messages to parents (and any one subscribed) whenever a child falls down. The physical object/enclosure itself should be large enough that it makes falling more likely. The device might use a combination of tilt sensors or accelerometers to detect a fall, or send data about "speed" or severity of the fall (in the case of the accelerometer). Here I've used a LED as a stand-in for internet functionality.
+
+https://www.tinkercad.com/things/dwfvWVWA4Y0-terrific-stantia-bombul/editel?sharecode=u_Pw7UlzQb4chknDIi-jGUEVvcpxsy9qP07Oa1NP144=
 
 Security issues: https://www.cbsnews.com/news/baby-monitor-hacker-delivers-creepy-message-to-child/
 
