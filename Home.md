@@ -1,5 +1,5 @@
 ### iBabyMonitor
-stream video of your kid (or anything) to your iPad/iPhone. Got it as a registry gift, used it a couple times. We stopped using it because we don’t really need a baby monitor (it was always easy to hear when the baby woke up /needed something in our house). I have the iBaby M2S Plus. It does what it says on the tin pretty well.
+stream video of your kid (or anything) to your iPad/iPhone. We got one of these as a registry gift, and used it a couple times. We stopped using it because we don’t really need a baby monitor (it was always easy to hear when the baby woke up /needed something in our house). I have the iBaby M2S Plus. It does what it says on the tin pretty well.
 
 **Data Flows**
 https://www.lucidchart.com/invitations/accept/7f9856f3-e588-4ccd-bb29-33f28a7019d5
@@ -29,7 +29,8 @@ Manufactured in Shenzhen, China
 
 ### Investments
 Yobi
-Future of Robotics in Early Education For Kids
+Future of Robotics in Early Education For Kids - an IoT 'Parent Assistant' https://ibabylabs.com/ai-robot-yobi/
+
 
 ### Investors
 **Hax Accelerator**
